@@ -1,0 +1,9 @@
+STAT_486: Group Project 1 Report
+Names: Matthew Blackley, Matthew Jensen, Orion Bowers, Jacob Fisher
+
+After trying a number of different models including a KNN/Lasso ensemble and different random forest models with different depths, but none performed as well as the original, top Lasso model.
+We did not acheive better MAE on our further group models than any individual models.
+
+Out-of-Sample MAE: 9.864864639932714
+
+The most important features seem to be long/lat (i.e. location), host_listings_count, accommatdates, beds and bedrooms, and availability

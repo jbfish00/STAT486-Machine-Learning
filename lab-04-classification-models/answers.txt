@@ -1,0 +1,29 @@
+# Part 1:
+1. t confidence interval (70.68520673536521, 72.98145993130144)
+2. bootstrap confidence interval (70.79916667, 72.93333333)
+3. proportion from simulation: 0.36568500000000004
+
+# Part 2 (comments and discoveries from SVM playground exercise)
+RBF is clearly better for moons and circles, while for blobs, linear was comparable to rbf. For each, gamma=20 seemed to overfit the data, but the test accuracy was still comparable to the other gammas. With less noise, the accuracy of all three gammas became closer and better across all three datasets. Increasing C increased overfitting for each set, but to a greater degree with moons and circles. Small sample size and small C is very bad and severely underfits the model.
+
+# Part 3 (comments and discoveries from GB playground exercise)
+Having too many esitmators leads to overfitting for each set, but the moons dataset was the most robust. Higher learning rate leads to overfitting as well and marginally worse accuracy than the other learning rate values.
+
+# Part 4
+Accuracy
+* SVM - SVC
+* RF - RandomForestClassifier
+* AdaBoost - AdaBoostClassifier
+* GB - GradientBoostingClassifier
+* ExtraTrees - ExtraTreesClassifier
+* Histogram GB - HistGradientBoostingClassifier  
+
+Fitting Time
+* SVM - 16.002872943878174
+* RF - 9.614659309387207
+* AdaBoost - 12.126567602157593
+* GB - 458.2573809623718
+* ExtraTrees - 5.320153474807739
+* Histogram GB - 346.38754200935364 
+
+Recommended model: ExtraTrees

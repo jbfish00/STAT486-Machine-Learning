@@ -1,0 +1,64 @@
+PIPELINES
+
+Part (2)
+(c) Training MSE: 1.535095636242086
+(d) Test MSE: 1.7543308610948436 
+(e) Your answer: 14.824629717754263	
+
+
+Part (3)
+(b) 
+Feature 1: Salnty Depthm (coef: 147.569766)
+Feature 2: Salnty Dry_T (coef: 35.153778)
+Feature 3: Salnty O2ml_L (coef: 32.217666)
+
+(c) 
+Feature 1: Depthm (coef: -146.550613)
+Feature 2: O2ml_L (coef: -37.244657)
+Feature 3: Dry_T (coef: -34.383804)
+
+(d) y-intercept: 11.607865265528682 
+
+Part (4) 
+(c1) Best hyperparameters: 
+* strategy: mean
+* poly degree: 1
+* n neighbors: 15
+* weight: distance
+(c2) Best MSE: 2.009963445544637
+(d) Time: 123.08959317207336
+(f) test MSE: 2.087222401430895 
+(g) Your answer: No
+
+Part (5) - (Repeat of part (4))
+(c1) Best hyperparameters: 
+* strategy: mean
+* poly degree: 1
+* n neighbors: 20
+* weight: distance
+(c2) Best MSE: 2.019125780195592
+(d) Time: 48.256178855895996
+(f) test MSE: 2.1221121661837947 
+(g) Your answer: No
+(h) Your answer: Grid search performed slightly better than random search
+
+Part (6) 
+(b1) Training MSE: 7.716784388216377e-13
+(b2) Test MSE: 1.462377671136538 
+(c) Your answer: Yes
+
+Part (7) 
+(b) Your answer: Pipelines can allow scaling for different sized datasets
+
+Part (8) 
+(b) Upload your CSV.  Make sure the file is named "predictions.csv", that there is only one column in the file, and there is NO header.
+
+GRADIENT DESCENT
+(c) 
+beta_0: 4.84548985
+beta_1: -0.25818952
+beta_2: -0.08677703
+beta_3: -0.29603492
+beta_4: 0.28041044
+
+(d) Your answer: Seemingly not as good

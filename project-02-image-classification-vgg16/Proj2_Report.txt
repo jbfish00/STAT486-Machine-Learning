@@ -1,0 +1,7 @@
+STAT_486: Project 2 Report
+Names: Jacob Fisher
+
+With the ImageDataGenerator, I played around with augmenting the training data through resizing and rotation. I also tinkered with batch size, number of epochs, and batchnormalization in a separate model. 
+After running several models, I chose the one that didn't have the greatest in-sample accuracy because it seemed to be overfit and ran for a while because of epoch number. It was a simpler model than one with certain features that I thought would have been optimizations, but were actually detrimental to the accuracy.
+
+Out-of-sample: 0.65

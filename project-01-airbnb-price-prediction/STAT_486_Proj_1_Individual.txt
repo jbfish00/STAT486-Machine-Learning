@@ -1,0 +1,26 @@
+STAT_486: Project 1 Report
+Name: Jacob Fisher
+
+Processing Steps:
+Imputation: Implemented imputation to handle missing values, using the mean for numerical features and the most frequent value for categorical features.
+Scaling: Applied standard scaling to numerical features to normalize their distributions.
+Encoding: Conducted one-hot encoding on categorical features to convert them into a numerical format suitable for modeling.
+Integrated preprocessing steps into a ColumnTransformer for streamlined processing.
+
+
+Tuning Hyperparameters:
+Explored multiple models: Linear Regression, Ridge Regression, (KNN)
+Performed hyperparameter tuning using GridSearchCV for models with critical hyperparameters 
+Evaluated models based on the Mean Absolute Error (MAE) using cross-validation on the training set to prevent overfitting.
+
+
+Selecting Final Model:
+The Linear Regression model was ultimately selected for final predictions. This choice was driven by the practical execution of the code which used a pipeline incorporating a LinearRegression estimator for training and predicting.
+The selection process was implicitly based on the completion of the code execution.
+
+Out-of-Sample MAE:
+321.8374965027776
+
+
+Most Important Features:
+Location and the dated factors seem to be important in my model. If I had done more perfectly, I would have cleaned the data a bit more to more effectively created some more coherent factors. That data cleaning likely would have greatly improved my MAE. Additionally, I may not have had to use a naive minimum prediction parameter to correct for certain negative predictions.

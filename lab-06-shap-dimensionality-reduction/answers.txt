@@ -1,0 +1,47 @@
+SHAP
+
+3. 
+Training F1: 0.8265947888589398
+Testing F1: 0.8260869565217391
+
+4b Top Words
+1 XXX
+2 XXX
+3 XXX
+4 XXX
+5 XXX
+
+4c XXX 
+
+5 Report index of observation you looked at
+true positive: XXX
+true negative: XXX
+false positive: XXX
+false negative: XXX
+
+6 Explain how the words in the text led to the prediction that was made
+true positive: XXX
+
+true negative: XXX
+
+false positive: XXX
+
+false negative: XXX
+
+
+DIMENSION REDUCTION
+A2. 84.15s
+A3. 87.59%
+
+B3. 46.77%
+B4. XXX
+B5. 43
+B7. 64.59s
+B8. 86.08%
+B9. 84.15s and 87.59%
+
+C3. 50 defintely had greater separation, but it was not nearly as prevalent as with umap. Time was still comprable between 50 and 30. 5 was not nearly as separated, but took four minutes less.
+
+D3. There was not much difference between 50 and 75, but there was much more spread with 5. 5 seems to have had shorter time, but not by a huge amount.
+
+

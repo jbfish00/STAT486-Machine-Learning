@@ -1,0 +1,15 @@
+2.
+(b) 1e-06
+(c) 1.7191144954794482 
+(d) 146.9476432046628
+(e) 0
+
+3.
+(b) 0.009882719034103215
+(c) 1.9594339866078299 
+(d) 2.395716963757587
+(e) 47
+
+4.
+(a) Based on the test MSE, it appears that Ridge performed better than Lasso.
+(b) Both models performed worse than the regularized model from before.

@@ -1,0 +1,7 @@
+STAT_486: Project 2 Report Part 2
+Name: Jacob Fisher
+
+-Ran additional models with differing hyperparameters. 
+-Suggested the use of and provided the code for data augmentation.
+-Contributed to discussion around different methods (random forest vs CNN vs ANN, tensorflow vs PyTorch)
+-Did the final write-up

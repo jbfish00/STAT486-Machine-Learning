@@ -1,0 +1,15 @@
+STAT_486: Group Project 2 Report
+Names: Matthew Blackley, Matthew Jensen, Orion Bowers, Jacob Fisher
+
+We used Orion's model, which was based on the VGG16 model with a couple two additional layers, and modified his code. We played around with early-stopping to avoid overfitting and cut down significantly on computing time. We also did some data augmentation for the training data which upped our accuracy greatly. We also tried increasing and decreasing the batch size, adding in dropout, and altering weights, but none of those methods improved our accuracy. We also looked at a PyTorch method and a rendom forest, but neither were as successful as our final model.
+
+# 10 Epochs, Data augmentation (1+ hour)
+# Train Accuracy 0.8324971053647241
+# Test (Validation) Accuracy 0.7914252607184241
+
+Matthew Blackley: Suggested and ran PyTorch method. Suggested and ran random forest method.
+Matthew Jensen: Suggested use of differing hyperparameters.
+Orion Bowers: Provided code for final model and ran several different models with differing hyperparameters.
+Jacob Fisher: Ran additional models with differing hyperparameters. Suggested the use of and provided the code for data augmentation.
+
+We all gathered together and discussed different methods. The dicussion was productive and led to contributions from each individual.
